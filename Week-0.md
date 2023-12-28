@@ -25,7 +25,7 @@
      • Functions  
      • Arrays and Vectors (important)  
      • Strings  
-     • Pointers and Iterators (important)  
+     • Pointers and Iterators (important for C++)  
 
  ## Bonus
  Try solving the following questions:
