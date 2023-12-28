@@ -1,3 +1,5 @@
+# Getting started
+
 ## Setting up your development environment
  1. VSCode installation | C++ setup - https://www.youtube.com/watch?v=j8nAHeVKL08
  2. https://code.visualstudio.com/docs/cpp/config-mingw
