@@ -9,6 +9,11 @@
  3. [Codeforces](https://codeforces.com/)
  4. [CodeChef](https://www.codechef.com/)
 
+## Instructions
+ 1. Try solving the questions on these platforms and upload them on your drive.  
+ 2. Save each question with their serial number (E1.cpp, A2.cpp etc.)
+ 3. Upload your solutions on google drive and submit the link in the excel (provided).
+
 **To get started with your coding journey, click on the links present below.**
 
 ## Resources  
