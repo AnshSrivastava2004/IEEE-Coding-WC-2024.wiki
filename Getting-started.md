@@ -16,12 +16,19 @@
  After going through the resources, make sure you're clear with the following:
   1. Working with your chosen development environment
   2. Some basic concepts:  
+
      • Datatypes and operators  
+
      • Loops and their applications (for, while, do while)  
+
      • Conditionals (If else.....)  
+
      • Functions  
+
      • Arrays and Vectors (important)  
+
      • Strings  
+
      • Pointers and Iterators (important)  
 
  
