@@ -15,7 +15,7 @@
 # Checklist
  After going through the resources, make sure you're clear with the following:
   1. Working with your chosen development environment
-  2. Some basic concepts:  
+  2. Some basic concepts:
      • Datatypes and operators  
      • Loops and their applications (for, while, do while)  
      • Conditionals (If else.....)  
