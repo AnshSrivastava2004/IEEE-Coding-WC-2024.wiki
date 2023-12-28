@@ -15,3 +15,8 @@
   1. Time complexity and its notations (Big O, Omega, Theta)
   2. Logarithmic time complexities
   3. Space complexity
+
+## Questions
+ Try solving the following: 
+  1. https://www.geeksforgeeks.org/practice-questions-time-complexity-analysis/
+  2. https://www.geeksforgeeks.org/miscellaneous-problems-of-time-complexity/
