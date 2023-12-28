@@ -1,3 +1,5 @@
+# Week 1
+
 ## Time complexity and space complexity
  1. Time complexity - https://www.youtube.com/watch?v=D6xkbGLQesk&ab_channel=CSDojo
  2. Notation - https://www.freecodecamp.org/news/big-o-notation-why-it-matters-and-why-it-doesnt-1674cfa8a23c/
