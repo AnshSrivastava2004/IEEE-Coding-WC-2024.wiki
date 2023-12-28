@@ -12,7 +12,7 @@
  4. Pointers - https://youtu.be/EvYmTCx9BFs
 
 ## Java
- 1. Java Complete Course - https://www.youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q
+ 1. Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0
  2. https://www.hackerrank.com/domains/java
 
 ## Checklist
