@@ -18,17 +18,11 @@
   2. Some basic concepts:  
 
      • Datatypes and operators  
-
      • Loops and their applications (for, while, do while)  
-
      • Conditionals (If else.....)  
-
      • Functions  
-
      • Arrays and Vectors (important)  
-
      • Strings  
-
      • Pointers and Iterators (important)  
 
  
