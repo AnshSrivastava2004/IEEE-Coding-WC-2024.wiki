@@ -5,11 +5,24 @@
 # C++
  1. https://www.educative.io/blog/c-is-a-good-first-language-to-learn\
  2. https://www.hackerrank.com/domains/cpp
- 3. C++ crash course - https://youtu.be/vLnPwxZdW4Y
+ 3. C++ Crash Course - https://youtu.be/vLnPwxZdW4Y
  4. Pointers - https://youtu.be/EvYmTCx9BFs
 
 # Java
- 1. Java crash course - https://www.youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q
+ 1. Java Complete Course - https://www.youtube.com/playlist?list=PLu0W_9lII9agS67Uits0UnJyrYiXhDS6q
  2. https://www.hackerrank.com/domains/java
+
+# Checklist
+ After going through the resources, make sure you're clear with the following:
+  1. Working with your chosen development environment
+  2. Some basic concepts: 
+     > Datatypes and operators
+     > Loops and their applications (for, while, do while)
+     > Conditionals (If else.....)
+     > Functions
+     > Arrays and Vectors (important)
+     > Strings
+     > Pointers and Iterators (important)
+
  
  
