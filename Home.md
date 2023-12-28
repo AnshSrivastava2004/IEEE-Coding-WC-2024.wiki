@@ -1,4 +1,4 @@
-**Welcome to the IEEE Coding wiki!**   
+**Welcome to the IEEE Coding wiki!**     
 **To get started with your coding journey, click on the links present below.**
 
 ## Resources  
