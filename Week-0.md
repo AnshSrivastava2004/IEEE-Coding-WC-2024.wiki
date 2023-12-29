@@ -1,7 +1,7 @@
 [Home](https://github.com/AnshSrivastava2004/IEEE-Coding-WC-2024/wiki)
 # Getting started
 
-## Setting up your development environment
+## Setting up your IDE
  1. VSCode installation - https://code.visualstudio.com/learn/get-started/basics
  2. https://code.visualstudio.com/docs/cpp/config-mingw
 
