@@ -2,13 +2,13 @@
 # Getting started
 
 ## Setting up your development environment
- 1. VSCode installation | C++ setup - https://www.youtube.com/watch?v=j8nAHeVKL08
+ 1. VSCode installation - https://code.visualstudio.com/learn/get-started/basics
  2. https://code.visualstudio.com/docs/cpp/config-mingw
 
 ## C++
  1. https://www.educative.io/blog/c-is-a-good-first-language-to-learn\
  2. https://www.hackerrank.com/domains/cpp
- 3. C++ Crash Course - https://youtu.be/vLnPwxZdW4Y
+ 3. C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y
  4. Pointers - https://youtu.be/EvYmTCx9BFs
 
 ## Java
@@ -31,4 +31,5 @@
  Try solving the following questions:
   1. https://www.codechef.com/problems/RECTANGL
   2. https://codeforces.com/problemset/problem/1353/B 
+  3. https://www.codechef.com/problems/GDTURN
  
