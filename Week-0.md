@@ -25,11 +25,26 @@
      • Strings  
      • Pointers and Iterators (important for C++)  
 
- ## Questions
- Try solving the following:
-  1. https://www.hackerrank.com/domains/cpp
-  2. https://www.hackerrank.com/domains/java
-  3. https://www.codechef.com/problems/RECTANGL
-  4. https://codeforces.com/problemset/problem/1353/B 
-  5. https://www.codechef.com/problems/GDTURN
+ ## Questions 
+&nbsp; https://www.hackerrank.com/domains/cpp     
+&nbsp; https://www.hackerrank.com/domains/java    
+
+  **Easy:**          
+&nbsp;    1. Program to print "Hello world"   
+&nbsp;    2. Program to find area of figure using l and b as inputs   
+&nbsp;    3. Program to find the sum, difference, product and quotient of two numbers  
+&nbsp;    4. Program to find if a given number is even or odd   
+&nbsp;    5. Program to find the greatest of 3 numbers   
+
+  **Advanced:**    
+&nbsp;    1. https://www.codechef.com/problems/GDTURN   
+&nbsp;    2. https://www.codechef.com/problems/PODIUM   
+&nbsp;    3. https://www.codechef.com/problems/SIXFRIENDS    
+&nbsp;    4. https://www.codechef.com/problems/PARLIAMENT    
+&nbsp;    5. https://leetcode.com/problems/palindrome-number/    
+&nbsp;    6. https://leetcode.com/problems/happy-number/    
+&nbsp;    7. https://leetcode.com/problems/fizz-buzz/    
+&nbsp;    8. https://www.codechef.com/problems/ASSIGNMNT    
+&nbsp;    9. https://www.codechef.com/problems/ODDSUMPAIR    
+  
  
