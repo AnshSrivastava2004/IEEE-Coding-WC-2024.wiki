@@ -1,4 +1,4 @@
-## Welcome to the IEEE Coding wiki!     
+# Welcome to the IEEE Coding wiki!     
 ## Introduction to Competitive Programming
  Competitive programming is an art form. It’s creative problem-solving at its finest, a combination of hard analytical thinking and creativity. Competitive programmers use their knowledge of algorithms and data structures and logical reasoning skills to solve challenging algorithmic problems in a limited time frame. 
 
