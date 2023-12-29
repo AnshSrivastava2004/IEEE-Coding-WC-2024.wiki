@@ -6,10 +6,12 @@
  2. https://code.visualstudio.com/docs/cpp/config-mingw
 
 ## C++ 
- C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y 
+ 1. C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y 
+ 2. https://www.geeksforgeeks.org/c-plus-plus/
 
 ## Java
- Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0 
+ 1. Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0 
+ 2. https://www.geeksforgeeks.org/java/
 
 ## Checklist
  After going through the resources, make sure you're clear with the following:
