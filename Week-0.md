@@ -5,11 +5,10 @@
  1. VSCode installation - https://code.visualstudio.com/learn/get-started/basics
  2. https://code.visualstudio.com/docs/cpp/config-mingw
 
-## C++
- 1. https://www.educative.io/blog/c-is-a-good-first-language-to-learn\
- 2. https://www.hackerrank.com/domains/cpp
- 3. C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y
- 4. Pointers - https://youtu.be/EvYmTCx9BFs
+## C++ 
+ 1. C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y
+ 2. Pointers - https://youtu.be/EvYmTCx9BFs
+ 3. https://www.hackerrank.com/domains/cpp
 
 ## Java
  1. Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0
