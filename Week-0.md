@@ -27,7 +27,7 @@
      • Pointers and Iterators (important for C++)  
 
  ## Questions
- Try solving the following questions:
+ Try solving the following:
   1. https://www.codechef.com/problems/RECTANGL
   2. https://codeforces.com/problemset/problem/1353/B 
   3. https://www.codechef.com/problems/GDTURN
