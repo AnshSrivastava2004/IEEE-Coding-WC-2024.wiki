@@ -6,13 +6,10 @@
  2. https://code.visualstudio.com/docs/cpp/config-mingw
 
 ## C++ 
- 1. C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y
- 2. Pointers - https://youtu.be/EvYmTCx9BFs
- 3. https://www.hackerrank.com/domains/cpp
+ C++ Crash Course - https://www.youtube.com/watch?v=vLnPwxZdW4Y 
 
 ## Java
- 1. Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0
- 2. https://www.hackerrank.com/domains/java
+ Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0 
 
 ## Checklist
  After going through the resources, make sure you're clear with the following:
@@ -28,7 +25,9 @@
 
  ## Questions
  Try solving the following:
-  1. https://www.codechef.com/problems/RECTANGL
-  2. https://codeforces.com/problemset/problem/1353/B 
-  3. https://www.codechef.com/problems/GDTURN
+  1. https://www.hackerrank.com/domains/cpp
+  2. https://www.hackerrank.com/domains/java
+  3. https://www.codechef.com/problems/RECTANGL
+  4. https://codeforces.com/problemset/problem/1353/B 
+  5. https://www.codechef.com/problems/GDTURN
  
