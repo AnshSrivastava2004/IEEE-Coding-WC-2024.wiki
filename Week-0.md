@@ -1,5 +1,5 @@
 [Home](https://github.com/AnshSrivastava2004/IEEE-Coding-WC-2024/wiki)
-# Getting started
+# Getting started:
 
 ## Setting up your IDE
  1. VSCode installation - https://code.visualstudio.com/learn/get-started/basics
@@ -26,7 +26,7 @@
      • Strings  
      • Pointers and Iterators (important for C++)  
 
- ## Bonus
+ ## Questions
  Try solving the following questions:
   1. https://www.codechef.com/problems/RECTANGL
   2. https://codeforces.com/problemset/problem/1353/B 
