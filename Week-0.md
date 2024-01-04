@@ -13,6 +13,10 @@
  1. Java Crash Course - https://www.youtube.com/watch?v=A74TOX803D0 
  2. https://www.geeksforgeeks.org/java/
 
+## Python
+ 1. Python Crash Course - https://youtu.be/eWRfhZUzrAc?si=Ghn8Q995Bhc_Y6xd
+ 2. https://www.geeksforgeeks.org/python-programming-language/
+
 ## Checklist
  After going through the resources, make sure you're clear with the following:
   1. Working with your chosen development environment
