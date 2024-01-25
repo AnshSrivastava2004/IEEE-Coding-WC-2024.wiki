@@ -36,6 +36,12 @@ A Sorting Algorithm is used to rearrange a given array or list of elements accor
 * Quick sort - https://www.geeksforgeeks.org/quick-sort/     
 * Merge sort - https://www.geeksforgeeks.org/merge-sort/ 
 
+**Video lectures:**  
+
+* Sorting - https://www.youtube.com/watch?v=HGk_ypEuS24 
+* Quicksort - https://www.youtube.com/watch?v=7h1s2SojIRw 
+* Merge sort - https://www.youtube.com/watch?v=mB5HXBb_HY8 
+
 ## Searching algorithms:
 Searching Algorithms are designed to check for an element or retrieve an element from any data structure where it is stored. 
   
