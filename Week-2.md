@@ -47,7 +47,7 @@ Searching Algorithms are designed to check for an element or retrieve an element
   
 **Types of searching algorithms:**   
 
-* Sequential Search: In this, the list or array is traversed sequentially, and every element is checked. For example, [linear search](https://www.geeksforgeeks.org/linear-search/)  
+* Sequential Search: In this, the array is traversed sequentially, and every element is checked. For example, [linear search](https://www.geeksforgeeks.org/linear-search/)  
 * Interval Search: These types of searching algorithms are more efficient than sequential ones as they repeatedly target the center of the search structure and divide the search space in half. For example, [binary search](https://www.geeksforgeeks.org/binary-search/) 
 
 **Video lecture for binary search** - https://youtu.be/C2apEw9pgtw?si=pkCH2fe75BjVqALC 
