@@ -9,7 +9,7 @@ An array is a collection of items stored at contiguous memory locations. The ide
 ###   • Java - 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://www.geeksforgeeks.org/arrays-in-java/   
 ###   • **C++** -  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Arrays - https://www.geeksforgeeks.org/c-arrays/   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Arrays - https://www.geeksforgeeks.org/cpp-arrays/  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Vectors - https://www.geeksforgeeks.org/vector-in-cpp-stl/   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Advantages of vectors over arrays - https://www.geeksforgeeks.org/advantages-of-vector-over-array-in-c/  
 ###   • **Python** -
